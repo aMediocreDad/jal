@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.0.1](https://github.com/amediocredad/jal/compare/v5.0.0...v5.0.1) (2026-12-24)
+
+### Bug Fixes
+
+-   Mark as verified for Foundry v14 (14.371) ([d79fd09](https://github.com/amediocredad/jal/commit/d79fd091e990a6cb859d45cd88ab45ed840a8b20))
+
 ## [5.0.0](https://github.com/amediocredad/jal/compare/v4.2.2...v5.0.0) (2026-05-12)
 
 ### ⚠ BREAKING CHANGES
