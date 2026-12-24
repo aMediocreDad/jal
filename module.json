@@ -10,11 +10,11 @@
 		}
 	],
 	"library": true,
-	"version": "5.0.0",
+	"version": "5.0.1",
 	"minimumCoreVersion": 13,
 	"compatibility": {
 		"minimum": 13,
-		"verified": 13
+		"verified": 14.371
 	},
 	"scripts": ["lib/lib.js"],
 	"url": "https://github.com/aMediocreDad/jal/",
